@@ -13088,5 +13088,16 @@
   "91316984b6b05675": "{free} left where T3 Code keeps its data and worktrees. Agents fail once it is full. Remove worktrees you no longer need.",
   "a349392bbf6b17e8": "Agents fail once the disk is full. Remove worktrees you no longer need.",
   "10970ce8145804c6": "{name} is overloaded",
-  "e0abcc7d6ecd020e": "{count, plural, one {{count} core} other {{count} cores}}"
+  "e0abcc7d6ecd020e": "{count, plural, one {{count} core} other {{count} cores}}",
+  "aa178bd3094f0e60": "{free} free",
+  "4c5abe08ddf306a2": "Disk",
+  "09d64bd5fdc06a60": "{count, plural, one {{count} CPU} other {{count} CPUs}}",
+  "c51c980459a069c6": "Memory",
+  "f2794ede6bf61adb": "{available} available",
+  "7bf57d0b2a7d6fa1": "Machine load",
+  "393308c663f983cb": "Machine load",
+  "5b2a5a6c5bd249fb": "The system is slowing agents down to free memory.",
+  "81aafe06d7fede9a": "Where T3 Code keeps its data and worktrees",
+  "9429f8ff8866edac": "CPU",
+  "79a21371b8db96da": "Work waits for a free CPU or for the disk, so agents run slowly."
 }
