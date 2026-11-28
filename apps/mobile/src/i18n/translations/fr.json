@@ -5723,5 +5723,20 @@
   "f6cf1627f4acc5ef": "Visibilité du commentaire",
   "eb1fd384ad5919dd": "Note interne",
   "b45f0b467e9406d0": "Répondre au client",
-  "15e5597f8f93ce12": "{start} à {end}"
+  "15e5597f8f93ce12": "{start} à {end}",
+  "91316984b6b05675": "Il reste {free} là où T3 Code conserve ses données et ses worktrees. Les agents échouent une fois l’espace plein. Supprimez les worktrees dont vous n’avez plus besoin.",
+  "a349392bbf6b17e8": "Les agents échouent une fois le disque plein. Supprimez les worktrees dont vous n’avez plus besoin.",
+  "176aba8a861db321": "{agent} (partagé)",
+  "35da0095824a8cc6": "Le travail attend la plupart du temps des lectures et écritures disque, les agents sont donc lents.",
+  "59d5d2129f7c592c": "Le système ralentit les agents pour libérer de la mémoire, ils peuvent donc cesser de répondre. Arrêter le plus gros agent aide les autres.",
+  "a9005afee8a1443b": "{name} manque de mémoire",
+  "e0abcc7d6ecd020e": "{count, plural, one {{count} cœur} other {{count} cœurs}}",
+  "9ca8e667746136de": "{name} n’a presque plus d’espace disque",
+  "10970ce8145804c6": "{name} est surchargé",
+  "447d5aeabd07566d": "Espace disque presque plein",
+  "2f2b0cbe90c3cc0e": "Le travail attend un processeur libre la plupart du temps, les agents et les builds sont donc lents.",
+  "5d8e1b6fc08d2e87": "Forcer l’arrêt de {name}",
+  "d734b976529ce0fe": "Mémoire insuffisante",
+  "4ef0839e3ea9a991": "Forcer l’arrêt tue les processus de {name} et met fin à son tour.",
+  "84930cd1713e96e5": "Machine surchargée"
 }

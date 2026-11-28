@@ -5729,5 +5729,20 @@
   "f6cf1627f4acc5ef": "Sichtbarkeit des Kommentars",
   "eb1fd384ad5919dd": "Interne Notiz",
   "b45f0b467e9406d0": "Dem Kunden antworten",
-  "15e5597f8f93ce12": "{start} bis {end}"
+  "15e5597f8f93ce12": "{start} bis {end}",
+  "91316984b6b05675": "Noch {free} frei, wo T3 Code seine Daten und Worktrees speichert. Agents schlagen fehl, sobald der Speicher voll ist. Entferne Worktrees, die du nicht mehr brauchst.",
+  "a349392bbf6b17e8": "Agents schlagen fehl, sobald die Festplatte voll ist. Entferne Worktrees, die du nicht mehr brauchst.",
+  "176aba8a861db321": "{agent} (geteilt)",
+  "35da0095824a8cc6": "Die Arbeit wartet die meiste Zeit auf Lese- und Schreibzugriffe der Festplatte, daher laufen Agents langsam.",
+  "59d5d2129f7c592c": "Das System bremst Agents aus, um Arbeitsspeicher freizugeben, daher reagieren sie eventuell nicht mehr. Den größten Agent zu stoppen hilft den übrigen.",
+  "a9005afee8a1443b": "{name}: Arbeitsspeicher knapp",
+  "e0abcc7d6ecd020e": "{count, plural, one {{count} Kern} other {{count} Kerne}}",
+  "9ca8e667746136de": "{name}: Speicherplatz fast voll",
+  "10970ce8145804c6": "{name} ist überlastet",
+  "447d5aeabd07566d": "Speicherplatz fast voll",
+  "2f2b0cbe90c3cc0e": "Die Arbeit wartet die meiste Zeit auf eine freie CPU, daher laufen Agents und Builds langsam.",
+  "5d8e1b6fc08d2e87": "Stopp für {name} erzwingen",
+  "d734b976529ce0fe": "Arbeitsspeicher knapp",
+  "4ef0839e3ea9a991": "Stopp erzwingen beendet die Prozesse von {name} und dessen Turn.",
+  "84930cd1713e96e5": "Rechner überlastet"
 }

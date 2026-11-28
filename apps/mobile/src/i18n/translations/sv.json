@@ -5729,5 +5729,20 @@
   "f6cf1627f4acc5ef": "Kommentarens synlighet",
   "eb1fd384ad5919dd": "Intern anteckning",
   "b45f0b467e9406d0": "Svara kunden",
-  "15e5597f8f93ce12": "{start} till {end}"
+  "15e5597f8f93ce12": "{start} till {end}",
+  "91316984b6b05675": "{free} kvar där T3 Code sparar sina data och worktrees. Agenterna misslyckas när det är fullt. Ta bort worktrees du inte längre behöver.",
+  "a349392bbf6b17e8": "Agenterna misslyckas när disken är full. Ta bort worktrees du inte längre behöver.",
+  "176aba8a861db321": "{agent} (delad)",
+  "35da0095824a8cc6": "Arbetet väntar på läsningar och skrivningar till disken större delen av tiden, så agenterna går långsamt.",
+  "59d5d2129f7c592c": "Systemet saktar ner agenterna för att frigöra minne, så de kan sluta svara. Att stoppa den största agenten hjälper resten.",
+  "a9005afee8a1443b": "{name} har ont om minne",
+  "e0abcc7d6ecd020e": "{count, plural, one {{count} kärna} other {{count} kärnor}}",
+  "9ca8e667746136de": "{name} har nästan slut på diskutrymme",
+  "10970ce8145804c6": "{name} är överbelastad",
+  "447d5aeabd07566d": "Nästan slut på diskutrymme",
+  "2f2b0cbe90c3cc0e": "Arbetet väntar på en ledig processor större delen av tiden, så agenter och byggen går långsamt.",
+  "5d8e1b6fc08d2e87": "Tvångsstoppa {name}",
+  "d734b976529ce0fe": "Ont om minne",
+  "4ef0839e3ea9a991": "Tvångsstopp avslutar processerna för {name} och dess tur.",
+  "84930cd1713e96e5": "Datorn är överbelastad"
 }

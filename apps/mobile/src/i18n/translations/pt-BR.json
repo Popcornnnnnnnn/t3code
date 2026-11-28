@@ -5723,5 +5723,20 @@
   "f6cf1627f4acc5ef": "Visibilidade do comentário",
   "eb1fd384ad5919dd": "Nota interna",
   "b45f0b467e9406d0": "Responder ao cliente",
-  "15e5597f8f93ce12": "{start} a {end}"
+  "15e5597f8f93ce12": "{start} a {end}",
+  "91316984b6b05675": "Restam {free} onde o T3 Code guarda seus dados e worktrees. Os agentes falham quando ele enche. Remova os worktrees de que você não precisa mais.",
+  "a349392bbf6b17e8": "Os agentes falham quando o disco enche. Remova os worktrees de que você não precisa mais.",
+  "176aba8a861db321": "{agent} (compartilhado)",
+  "35da0095824a8cc6": "O trabalho espera por leituras e gravações no disco a maior parte do tempo, então os agentes ficam lentos.",
+  "59d5d2129f7c592c": "O sistema está deixando os agentes mais lentos para liberar memória, então eles podem parar de responder. Parar o maior agente ajuda os demais.",
+  "a9005afee8a1443b": "{name} está com pouca memória",
+  "e0abcc7d6ecd020e": "{count, plural, one {{count} núcleo} other {{count} núcleos}}",
+  "9ca8e667746136de": "{name} está quase sem espaço em disco",
+  "10970ce8145804c6": "{name} está sobrecarregado",
+  "447d5aeabd07566d": "Quase sem espaço em disco",
+  "2f2b0cbe90c3cc0e": "O trabalho espera por uma CPU livre a maior parte do tempo, então agentes e builds ficam lentos.",
+  "5d8e1b6fc08d2e87": "Forçar parada de {name}",
+  "d734b976529ce0fe": "Pouca memória",
+  "4ef0839e3ea9a991": "Forçar a parada encerra os processos de {name} e o turno dele.",
+  "84930cd1713e96e5": "Máquina sobrecarregada"
 }

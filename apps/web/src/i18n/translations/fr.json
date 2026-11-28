@@ -13067,5 +13067,18 @@
   "0d50b5bfe7151ece": "Impossible de télécharger le fichier",
   "eb1fd384ad5919dd": "Note interne",
   "b45f0b467e9406d0": "Répondre au client",
-  "d454bfdeea6f1129": "Ouvrir l’aperçu"
+  "d454bfdeea6f1129": "Ouvrir l’aperçu",
+  "447d5aeabd07566d": "Espace disque presque plein",
+  "84930cd1713e96e5": "Machine surchargée",
+  "9ca8e667746136de": "{name} n’a presque plus d’espace disque",
+  "176aba8a861db321": "{agent} (partagé)",
+  "a9005afee8a1443b": "{name} manque de mémoire",
+  "d734b976529ce0fe": "Mémoire insuffisante",
+  "35da0095824a8cc6": "Le travail attend la plupart du temps des lectures et écritures disque, les agents sont donc lents.",
+  "59d5d2129f7c592c": "Le système ralentit les agents pour libérer de la mémoire, ils peuvent donc cesser de répondre. Arrêter le plus gros agent aide les autres.",
+  "2f2b0cbe90c3cc0e": "Le travail attend un processeur libre la plupart du temps, les agents et les builds sont donc lents.",
+  "91316984b6b05675": "Il reste {free} là où T3 Code conserve ses données et ses worktrees. Les agents échouent une fois l’espace plein. Supprimez les worktrees dont vous n’avez plus besoin.",
+  "a349392bbf6b17e8": "Les agents échouent une fois le disque plein. Supprimez les worktrees dont vous n’avez plus besoin.",
+  "10970ce8145804c6": "{name} est surchargé",
+  "e0abcc7d6ecd020e": "{count, plural, one {{count} cœur} other {{count} cœurs}}"
 }

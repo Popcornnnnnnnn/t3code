@@ -13062,5 +13062,18 @@
   "0d50b5bfe7151ece": "No se pudo descargar el archivo",
   "eb1fd384ad5919dd": "Nota interna",
   "b45f0b467e9406d0": "Responder al cliente",
-  "d454bfdeea6f1129": "Abrir vista previa"
+  "d454bfdeea6f1129": "Abrir vista previa",
+  "447d5aeabd07566d": "Casi sin espacio en disco",
+  "84930cd1713e96e5": "Equipo sobrecargado",
+  "9ca8e667746136de": "{name} casi no tiene espacio en disco",
+  "176aba8a861db321": "{agent} (compartido)",
+  "a9005afee8a1443b": "{name} tiene poca memoria",
+  "d734b976529ce0fe": "Poca memoria",
+  "35da0095824a8cc6": "El trabajo espera la mayor parte del tiempo a lecturas y escrituras del disco, así que los agentes van lentos.",
+  "59d5d2129f7c592c": "El sistema está ralentizando los agentes para liberar memoria, así que pueden dejar de responder. Detener el agente más grande ayuda al resto.",
+  "2f2b0cbe90c3cc0e": "El trabajo espera una CPU libre la mayor parte del tiempo, así que los agentes y las compilaciones van lentos.",
+  "91316984b6b05675": "Quedan {free} donde T3 Code guarda sus datos y worktrees. Los agentes fallan cuando se llena. Elimina los worktrees que ya no necesites.",
+  "a349392bbf6b17e8": "Los agentes fallan cuando el disco se llena. Elimina los worktrees que ya no necesites.",
+  "10970ce8145804c6": "{name} está sobrecargado",
+  "e0abcc7d6ecd020e": "{count, plural, one {{count} núcleo} other {{count} núcleos}}"
 }

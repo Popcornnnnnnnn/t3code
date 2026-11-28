@@ -13074,5 +13074,18 @@
   "0d50b5bfe7151ece": "Det gick inte att ladda ned filen",
   "eb1fd384ad5919dd": "Intern anteckning",
   "b45f0b467e9406d0": "Svara kunden",
-  "d454bfdeea6f1129": "Öppna förhandsvisning"
+  "d454bfdeea6f1129": "Öppna förhandsvisning",
+  "447d5aeabd07566d": "Nästan slut på diskutrymme",
+  "84930cd1713e96e5": "Datorn är överbelastad",
+  "9ca8e667746136de": "{name} har nästan slut på diskutrymme",
+  "176aba8a861db321": "{agent} (delad)",
+  "a9005afee8a1443b": "{name} har ont om minne",
+  "d734b976529ce0fe": "Ont om minne",
+  "35da0095824a8cc6": "Arbetet väntar på läsningar och skrivningar till disken större delen av tiden, så agenterna går långsamt.",
+  "59d5d2129f7c592c": "Systemet saktar ner agenterna för att frigöra minne, så de kan sluta svara. Att stoppa den största agenten hjälper resten.",
+  "2f2b0cbe90c3cc0e": "Arbetet väntar på en ledig processor större delen av tiden, så agenter och byggen går långsamt.",
+  "91316984b6b05675": "{free} kvar där T3 Code sparar sina data och worktrees. Agenterna misslyckas när det är fullt. Ta bort worktrees du inte längre behöver.",
+  "a349392bbf6b17e8": "Agenterna misslyckas när disken är full. Ta bort worktrees du inte längre behöver.",
+  "10970ce8145804c6": "{name} är överbelastad",
+  "e0abcc7d6ecd020e": "{count, plural, one {{count} kärna} other {{count} kärnor}}"
 }
